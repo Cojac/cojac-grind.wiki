@@ -1,4 +1,4 @@
-**Contents**
+**Cojac-grind User Guide**
 [TOC]
 
 ---
@@ -20,7 +20,7 @@ Cojac-grind is offered (without warranty of course) in the hope it can be useful
 as well as in the software industry. Any comment/feedback is welcome!
 
 It's a first prototype. No warranty at all. We offer a far better tool
-for Java, named [COJAC](https://code.google.com/p/cojac).
+for Java, named [COJAC](https://github.com/frederic-bapst/Cojac).
 
 The general concept of "numerical problem sniffer" is presented in our
 [article](http://drdobbs.com/testing/232601564#) published by Dr Dobb's.
@@ -46,7 +46,7 @@ The general concept of "numerical problem sniffer" is presented in our
 
 # 3. What Cojac-grind considers suspicious #
 
-Cojac-grind essentially takes the same principles as [COJAC](https://code.google.com/p/cojac), and watches the following symptoms:
+Cojac-grind essentially takes the same principles as [COJAC](https://github.com/frederic-bapst/Cojac), and watches the following symptoms:
 
   * **Integer overflow**: the result is out-of-bounds for a 16/32/64bits integer arithmetic operation (not bit-shift operations). Examples: `3*INT_MAX, Integer.INT_MIN/-1`
   * **Smearing**:  adding/subtracting a non-zero floating point number has no effect because the two operands have excessively different orders of magnitude. Examples: `(342.0+1.0E-43), (342.0-1.0E+43)`
@@ -142,7 +142,7 @@ There are still important limitations, the following list is certainly incomplet
     * Of course a suspicious operation is not always the manifestation of a software defect. For instance, you can rely on integer overflows to compute a hash function, or maybe cancellation phenomenon is not a problem because the floating point numbers you deal with do not suffer from imprecision.
     * ...
 
-Any comment is welcome (use http://groups.google.com/group/cojac-grind-discuss).
+Any comment is welcome.
 
 
 ---

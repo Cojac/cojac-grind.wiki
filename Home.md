@@ -2,6 +2,6 @@ A Valgrind tool that watches arithmetic operations and signals suspecious events
 
 Look at the [User Guide](https://github.com/frederic-bapst/cojac-grind/wiki/Cojac-grind-User-Guide) for a more detailed description.
 
-We have also realized a similar tool for Java: [COJAC](https://code.google.com/p/cojac).
+We have also realized a similar tool for Java: [COJAC](https://github.com/frederic-bapst/Cojac).
 
 Our [article](http://drdobbs.com/testing/232601564#) in Dr Dobb's can be considered as the "white paper" of this project.
