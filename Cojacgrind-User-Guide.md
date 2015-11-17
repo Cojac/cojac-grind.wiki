@@ -3,7 +3,7 @@
 ###Contents: 
 
 1. [Introduction](Cojacgrind-User-Guide#1-introduction)
-2. [Download and build](User-Guide#2-download-and-build)
+2. [Download and build](Cojacgrind-User-Guide#2-download-and-build)
 3. [What Cojac-grind considers suspicious](Cojacgrind-User-Guide#3-what-cojac-grind-considers-suspicious)
 4. [Cojac-grind options](Cojacgrind-User-Guide#4-cojac-grind-options)
 5. [Example](Cojacgrind-User-Guide#5-example)
