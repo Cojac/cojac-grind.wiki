@@ -1,6 +1,6 @@
 A Valgrind tool that watches arithmetic operations and signals suspecious events (integer overflow, cancellation, smearing, underflow, NaN result...).
 
-Look at the [User Guide](https://github.com/Cojac/cojac-grind/wiki/Cojac-grind-User-Guide) for a more detailed description.
+Look at the [User Guide](https://github.com/Cojac/cojac-grind/wiki/Cojacgrind-User-Guide) for a more detailed description.
 
 We have also realized a similar tool for Java: [COJAC](https://github.com/Cojac/Cojac).
 
