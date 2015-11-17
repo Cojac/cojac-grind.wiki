@@ -1,6 +1,6 @@
-**Cojac-grind User Guide**
-[TOC]
+# *** *Cojac-grind User Guide* ***
 
+Contents: 
 1. [Introduction](Cojacgrind-User-Guide#1-introduction)
 2. [Download and build](User-Guide#2-download-and-build)
 3. [What Cojac-grind considers suspicious](Cojacgrind-User-Guide#3-what-cojac-grind-considers-suspicious)
