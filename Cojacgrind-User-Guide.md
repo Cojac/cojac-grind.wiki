@@ -4,10 +4,10 @@
 1. [Introduction](Cojacgrind-User-Guide#1-introduction)
 2. [Download and build](User-Guide#2-download-and-build)
 3. [What Cojac-grind considers suspicious](Cojacgrind-User-Guide#3-what-cojac-grind-considers-suspicious)
-4. Cojac-grind options(Cojacgrind-User-Guide#4-cojac-grind-options)
-5. Example(Cojacgrind-User-Guide#5-example)
-6. Known issues(Cojacgrind-User-Guide#6-known-issues)
-7. Related work(Cojacgrind-User-Guide#7-related-work)
+4. [Cojac-grind options](Cojacgrind-User-Guide#4-cojac-grind-options)
+5. [Example](Cojacgrind-User-Guide#5-example)
+6. [Known issues](Cojacgrind-User-Guide#6-known-issues)
+7. [Related work](Cojacgrind-User-Guide#7-related-work)
 
 ---
 
