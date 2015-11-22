@@ -29,7 +29,7 @@ Cojac-grind is offered (without warranty of course) in the hope it can be useful
 as well as in the software industry. Any comment/feedback is welcome!
 
 It's a first prototype. No warranty at all. We offer a far better tool
-for Java, named [COJAC](https://github.com/frederic-bapst/Cojac).
+for Java, named [COJAC](https://github.com/Cojac/Cojac).
 
 The general concept of "numerical problem sniffer" is presented in our
 [article](http://drdobbs.com/testing/232601564#) published by Dr Dobb's.
@@ -55,7 +55,7 @@ The general concept of "numerical problem sniffer" is presented in our
 
 # 3. What Cojac-grind considers suspicious #
 
-Cojac-grind essentially takes the same principles as [COJAC](https://github.com/frederic-bapst/Cojac), and watches the following symptoms:
+Cojac-grind essentially takes the same principles as [COJAC](https://github.com/Cojac/Cojac), and watches the following symptoms:
 
   * **Integer overflow**: the result is out-of-bounds for a 16/32/64bits integer arithmetic operation (not bit-shift operations). Examples: `3*INT_MAX, Integer.INT_MIN/-1`
   * **Smearing**:  adding/subtracting a non-zero floating point number has no effect because the two operands have excessively different orders of magnitude. Examples: `(342.0+1.0E-43), (342.0-1.0E+43)`
@@ -193,6 +193,6 @@ Other interesting contributions include IntScope and RICH.
 
 Happy numerical problem sniffing!
 
-Frederic Bapst
+The Cojac & Cojac-grind team
 
 
